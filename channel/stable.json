@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "fbclaim",
   "channel": "stable",
-  "version": "1.1.1",
-  "build": 1,
-  "tag": "v1.1.1",
-  "notes": "点击产品名或底栏版本号，在关于页手动检查更新。有新版时可打开发布页下载。"
+  "version": "1.1.2",
+  "build": 2,
+  "tag": "v1.1.2",
+  "notes": "更新激活面板，个人版和团队版分别展示激活成功动画。原有卡密继续有效。"
 }
