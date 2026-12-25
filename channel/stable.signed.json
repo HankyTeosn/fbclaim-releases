@@ -2,12 +2,12 @@
   "schema": 1,
   "product": "fbclaim",
   "channel": "stable",
-  "version": "1.1.6",
-  "build": 6,
-  "tag": "v1.1.6",
-  "notes": "新增一键更新和更新摘要，确认后自动下载安装并重启，保留登录状态和本机数据。运行中的任务会阻止安装。新增可关闭的公告提示。1.1.5 及更早版本请先手动升级一次。",
-  "asset": "fbclaim-1.1.6-Windows-x64.zip",
-  "size": 227965833,
-  "sha256": "3f1d59961bd60fc88b6ee344d834ac63783baf2a4c3d68e5dabc6568ec62eed8",
-  "signature": "mHj+UNOoaFQBKohqG4c56flOrCUFuljK2Q5fnW6tB9kvkbuDAWofGY0UCxT8eBKVqeS6uR7koMGGZGIe6dtiBw=="
+  "version": "1.1.7",
+  "build": 7,
+  "tag": "v1.1.7",
+  "notes": "新版提示直接展示更新摘要，点击「更新并重启」即可下载安装，无需再次确认。保留登录状态和本机数据。有任务进行时会暂停安装。",
+  "asset": "fbclaim-1.1.7-Windows-x64.zip",
+  "size": 227967123,
+  "sha256": "1ba30598a635cab08be3a1a215eb696842315c023e839a4b44217e4a20992147",
+  "signature": "/1BE3hTpdQU5o5pnAiHVsQtfTnJWh/J1Vs6v9I/auJUdOeFXENomWlZSE3dki8stadnIqS1wSZg85J61nemtCw=="
 }
