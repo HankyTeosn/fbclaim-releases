@@ -2,12 +2,12 @@
   "schema": 1,
   "product": "fbclaim",
   "channel": "stable",
-  "version": "1.1.8",
-  "build": 8,
-  "tag": "v1.1.8",
-  "notes": "修复一键更新后重启时偶发的管道错误弹窗，保留登录状态、台账和浏览器环境。",
-  "asset": "fbclaim-1.1.8-Windows-x64.zip",
-  "size": 227967164,
-  "sha256": "1e6458c402c53cba4a47cb7fa80f5c3a26ae6004e753e9bc2eccb20bbf135da3",
-  "signature": "ejGSZyLqfYC3CYpH0mWGQ7ED+BDbiSc1Fq2IlIo6p4y+BKtymp2S9Cox9/ZVKhmBCWXZWK5Om0uYVzQ0GBbaCA=="
+  "version": "1.1.9",
+  "build": 9,
+  "tag": "v1.1.9",
+  "notes": "新增浏览器缓存总上限，默认 10 GB，可在「更多 → 清理目录」调整。超限后空闲时优先清理久未使用的缓存，保留登录状态、浏览器资料和业务数据。",
+  "asset": "fbclaim-1.1.9-Windows-x64.zip",
+  "size": 227978848,
+  "sha256": "f7cb7a02dc473342844acc8f8429a42ae602d32b502f61889b297206236232f2",
+  "signature": "s4Xbv7uDEZZ7fCbj/slYaYbgPfn5gla1RuI06xzQTOb+RkkL44oZgkFUgnmaAHXILfgbLnzQC+ZC2b+GMJGGBA=="
 }
