@@ -2,12 +2,12 @@
   "schema": 1,
   "product": "fbclaim",
   "channel": "stable",
-  "version": "1.1.9",
-  "build": 9,
-  "tag": "v1.1.9",
-  "notes": "新增浏览器缓存总上限，默认 10 GB，可在「更多 → 清理目录」调整。超限后空闲时优先清理久未使用的缓存，保留登录状态、浏览器资料和业务数据。",
-  "asset": "fbclaim-1.1.9-Windows-x64.zip",
-  "size": 227978848,
-  "sha256": "f7cb7a02dc473342844acc8f8429a42ae602d32b502f61889b297206236232f2",
-  "signature": "s4Xbv7uDEZZ7fCbj/slYaYbgPfn5gla1RuI06xzQTOb+RkkL44oZgkFUgnmaAHXILfgbLnzQC+ZC2b+GMJGGBA=="
+  "version": "1.1.10",
+  "build": 10,
+  "tag": "v1.1.10",
+  "notes": "新增认领停用账户开关（默认关）与认领前多语种存活检测、认领直进 P4 加速、Business 二次登录弹窗自动处理及内置多 IP 订阅节点智能优选；加固启动取消、配置 DPAPI 加密保护与账号身份核对，修复主个号按钮对比度与多并发开窗延迟问题。",
+  "asset": "fbclaim-1.1.10-Windows-x64.zip",
+  "size": 249777535,
+  "sha256": "cfa06accf808988e3872c717c323ba91a4686d89dc9e37b8c6cf792219d26ef9",
+  "signature": "OdoXFtQ1LrF6c1N2x+UPggINuCqEGodd/ugVOOB6QrlHPYLMNPASBuw8XpjRTSv1PpU2Oqd94MwxYL/uwcBzAQ=="
 }
