@@ -2,12 +2,12 @@
   "schema": 1,
   "product": "fbclaim",
   "channel": "stable",
-  "version": "1.1.11",
-  "build": 11,
-  "tag": "v1.1.11",
-  "notes": "修复过完人机验证被 FB 踢回空白登录页后在不限时模式下死卡占槽的问题：稳定停在登录页 8 秒自动退出并触发一次自动重填账密抢救，补登后仍被踢不再弹出第二道人机题，立刻关窗释放槽位并标记 seccheck；同一批连续 3 个号被踢回登录页时自动发出出口 IP 软风控预警。",
-  "asset": "fbclaim-1.1.11-Windows-x64.zip",
-  "size": 249779017,
-  "sha256": "bc3023f51b3844164a7b755e4eb4405eca90aea55491a8ffe3b64cc879491430",
-  "signature": "+u+EO4MgGKwkZKBKn6gC59Z+ojf0UuT3wdsZurrAFSE2k+zPfpfaJSaRErPZcKSrF8gUDJNmqzwMceTttwaAAw=="
+  "version": "1.1.12",
+  "build": 12,
+  "tag": "v1.1.12",
+  "notes": "修复非英文 FB 动态首页及查询串含 login 时不跳转的问题（接入语种无关动态页结构判据）；修复人机验证中途因 away 静态锁死误关窗（点名跑所选永不触发 away 限流、普通批实时检测键鼠恢复不限时、掉回登录页宽限放宽至 15 秒）；修复 Verify with Google 页误判登录循环及 2FA 验证方式弹窗点不中 Authentication app 卡死的问题。",
+  "asset": "fbclaim-1.1.12-Windows-x64.zip",
+  "size": 249782138,
+  "sha256": "95d809ffcc511bfed3c039364e187eadc5ddabef593b2886147ae4982f36dbb0",
+  "signature": "zKirOMOLg1GUI+LPCbwG1o/leyD3Tm1fM7m+Vp8PqLdHt5YOGflae+MNZULhTx9m3dLGfUZaXdjgqSYiMONMCw=="
 }
