@@ -2,12 +2,12 @@
   "schema": 1,
   "product": "fbclaim",
   "channel": "stable",
-  "version": "1.1.10",
-  "build": 10,
-  "tag": "v1.1.10",
-  "notes": "新增认领停用账户开关（默认关）与认领前多语种存活检测、认领直进 P4 加速、Business 二次登录弹窗自动处理及内置多 IP 订阅节点智能优选；加固启动取消、配置 DPAPI 加密保护与账号身份核对，修复主个号按钮对比度与多并发开窗延迟问题。",
-  "asset": "fbclaim-1.1.10-Windows-x64.zip",
-  "size": 249777535,
-  "sha256": "cfa06accf808988e3872c717c323ba91a4686d89dc9e37b8c6cf792219d26ef9",
-  "signature": "OdoXFtQ1LrF6c1N2x+UPggINuCqEGodd/ugVOOB6QrlHPYLMNPASBuw8XpjRTSv1PpU2Oqd94MwxYL/uwcBzAQ=="
+  "version": "1.1.11",
+  "build": 11,
+  "tag": "v1.1.11",
+  "notes": "修复过完人机验证被 FB 踢回空白登录页后在不限时模式下死卡占槽的问题：稳定停在登录页 8 秒自动退出并触发一次自动重填账密抢救，补登后仍被踢不再弹出第二道人机题，立刻关窗释放槽位并标记 seccheck；同一批连续 3 个号被踢回登录页时自动发出出口 IP 软风控预警。",
+  "asset": "fbclaim-1.1.11-Windows-x64.zip",
+  "size": 249779017,
+  "sha256": "bc3023f51b3844164a7b755e4eb4405eca90aea55491a8ffe3b64cc879491430",
+  "signature": "+u+EO4MgGKwkZKBKn6gC59Z+ojf0UuT3wdsZurrAFSE2k+zPfpfaJSaRErPZcKSrF8gUDJNmqzwMceTttwaAAw=="
 }
